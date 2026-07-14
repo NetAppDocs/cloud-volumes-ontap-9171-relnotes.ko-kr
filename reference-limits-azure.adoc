@@ -18,12 +18,14 @@ Cloud Volumes ONTAP에는 안정적인 운영을 위한 스토리지 구성 제�
 
 
 
+[[maximum-system-capacity-by-license]]
 == 라이센스별 최대 시스템 용량
 
 Cloud Volumes ONTAP 시스템의 최대 시스템 용량은 라이센스에 따라 결정됩니다. 최대 시스템 용량에는 디스크 기반 스토리지와 데이터 계층화에 사용되는 오브젝트 스토리지가 포함됩니다.
 
 NetApp은 시스템 용량 제한 초과를 지원하지 않습니다. 라이선스 용량 제한에 도달하면 NetApp Console에 조치 필요 메시지가 표시되고 디스크 추가가 차단됩니다.
 
+[[cap-license-azure]]
 .용량 기반 라이센스의 용량 제한
 용량 기반 라이선스를 사용하면 각 Cloud Volumes ONTAP 시스템은 객체 스토리지로의 계층화를 지원합니다. 전체 계층화된 용량은 클라우드 공급자의 버킷 제한까지 확장할 수 있습니다. 라이선스는 용량 제한을 부과하지 않지만 계층화를 구성하고 관리할 때 최적의 성능, 안정성 및 비용 효율성을 보장하기 위해 https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["FabricPool 모범 사례"^]를 따라야 합니다.  https://learn.microsoft.com/en-us/azure/storage/common/scalability-targets-standard-account["관리 디스크에 대한 Azure 설명서"^] 및 https://learn.microsoft.com/en-us/azure/storage/blobs/scalability-targets["Blob 스토리지에 대한 Azure 설명서"^]를 참조하십시오.
 
@@ -54,6 +56,7 @@ NetApp은 시스템 용량 제한 초과를 지원하지 않습니다. 라이선
 
 
 
+[[aggregate-limits]]
 == 애그리게이트 제한
 
 Cloud Volumes ONTAP는 Azure 스토리지를 디스크로 사용하고 이를 _애그리게이트_로 그룹화합니다. 애그리게이트는 볼륨에 스토리지를 제공합니다.
@@ -83,6 +86,7 @@ Cloud Volumes ONTAP는 Azure 스토리지를 디스크로 사용하고 이를 _�
 
 
 
+[[disk-and-tiering-limits-by-vm-size]]
 == VM 크기별 디스크 및 계층화 제한
 
 용량 제한은 VM 크기 및 시스템 유형(단일 노드 또는 HA 쌍 시스템)에 따라 다릅니다.
@@ -101,6 +105,7 @@ Cloud Volumes ONTAP는 Azure 스토리지를 디스크로 사용하고 이를 _�
 
 
 
+[[limits-for-different-deployment-modes-of-capacity-based-licensing]]
 === 용량 기반 라이센스의 다양한 배포 모드에 대한 제한 사항
 
 다음 디스크 제한은 용량 기반 라이센스 패키지를 사용하는 Cloud Volumes ONTAP 시스템에 적용됩니다. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["Cloud Volumes ONTAP 라이센스 옵션에 대해 알아보십시오"^]
@@ -331,6 +336,7 @@ NOTE: 단일 노드, 페이지 블롭이 있는 단일 가용성 영역의 HA �
 |===
 
 
+[[limits-for-different-deployment-modes-of-node-based-licensing]]
 === 노드 기반 라이센스의 다양한 배포 모드에 대한 제한 사항
 
 노드 기반 라이센스를 사용하는 Cloud Volumes ONTAP 시스템에는 다음 디스크 제한이 적용됩니다. 노드 기반 라이센스는 노드별로 Cloud Volumes ONTAP 라이센스를 부여할 수 있는 이전 세대 모델입니다. 노드 기반 라이센스는 기존 고객에게 계속 제공됩니다.
@@ -618,6 +624,7 @@ HA 쌍에는 페이지 블롭과 다중 가용 영역의 두 가지 구성 유�
 ====
 
 
+[[storage-vm-limits]]
 == 스토리지 VM 제한
 
 일부 구성에서는 Cloud Volumes ONTAP용 추가 스토리지 VM(SVM)을 생성할 수 있습니다.
@@ -663,6 +670,7 @@ https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-managing-svms-azur
 
 
 
+[[file-and-volume-limits]]
 == 파일 및 볼륨 제한
 
 [cols="22,22,56"]
@@ -705,6 +713,7 @@ https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-managing-svms-azur
 
 
 
+[[iscsi-storage-limits]]
 == iSCSI 스토리지 제한
 
 [cols="3*"]

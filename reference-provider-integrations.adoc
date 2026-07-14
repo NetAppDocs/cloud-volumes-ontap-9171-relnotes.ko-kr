@@ -18,6 +18,7 @@ NetApp이 클라우드 제공업체와 협력하여 잠재적인 문제를 해�
 
 
 
+[[collaborative-support-best-practices]]
 == 협업 지원 모범 사례
 
 NetApp은 라이선스 사용자에게 지원을 제공하기 위해 최선을 다하며, 라이선스 사용자가 보고하는 Cloud Volumes ONTAP 관련 기술 지원 문제를 해결하기 위해 상업적으로 합리적인 노력을 기울일 것입니다. NetApp과 해당 클라우드 제공업체는 서로의 라이선스 소프트웨어 또는 인프라에 대해 직접적인 지원 의무를 지지 않습니다.
@@ -26,6 +27,7 @@ NetApp은 해당 클라우드 공급자 서비스로 인해 발생할 수 있는
 
 
 
+[[azure-maintenance-events]]
 == Azure 유지보수 이벤트
 
 Microsoft는 Cloud Volumes ONTAP VM에 영향을 줄 수 있는 Azure 가상 머신(VM) 인프라에 대한 유지 관리 이벤트를 예약하고 프로그램 방식으로 공지합니다. 이러한 이벤트는 유지보수 윈도우 15분 전에 공지됩니다.
